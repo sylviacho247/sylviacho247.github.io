@@ -6,7 +6,7 @@ summary: "A spring of voice research: Vancouver, Philadelphia, and Seoul."
 
 This spring took my research on voices from Vancouver to Philadelphia to Seoul — three presentations in under four weeks.
 
-**April 30 — Vancouver.** I gave a talk titled *How early multilingual experience shapes voice quality production: evidence from Korean heritage speakers in Vancouver, BC* at the UBC Language Sciences 7th Annual Postdoctoral &amp; Graduate Research Day. (I won the best presentation award!)
+**April 30 — Vancouver.** I gave a talk titled *How early multilingual experience shapes voice quality production: evidence from Korean heritage speakers in Vancouver, BC* at the UBC Language Sciences 7th Annual Postdoctoral &amp; Graduate Research Day.
 
 **May 12 — Philadelphia.** I presented a poster, *Acoustic patterns of voice quality in Korean heritage speakers*, at the 190th Meeting of the Acoustical Society of America.
 
